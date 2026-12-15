@@ -1,2 +1,8 @@
 node_modules
 dist
+
+# WXT
+.output
+.wxt
+web-ext.config.ts
+stats.html
