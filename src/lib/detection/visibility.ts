@@ -2,7 +2,7 @@
 const MIN_SIZE = 2;
 
 /**
- * Whether the user can currently see — and therefore click — the element:
+ * Whether the user can currently see - and therefore click - the element:
  * it has a real size, is inside the viewport, isn't hidden by CSS or ARIA,
  * and (optionally) isn't covered by something else at its centre.
  */
@@ -18,7 +18,7 @@ export function isVisible(el: Element, rect: DOMRect, checkOcclusion = true): bo
 }
 
 /**
- * Hit-tests the centre of the element's on-screen part. If the topmost element
+ * Hit-tests the center of the element's on-screen part. If the topmost element
  * there is the element itself or one of its descendants, nothing covers it
  * (e.g. a dialog, a menu, or a scroll container clipping it).
  */
